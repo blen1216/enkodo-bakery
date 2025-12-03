@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bakery Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="menu-icon" onclick="toggleMenu()">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+    </div>
+
+    <nav class="nav-menu" id="navMenu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="menu.html">Menu</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <header class="hero">
+        <h1>Welcome to Enkodo Bakery</h1>
+        <p>Delicious treats baked fresh daily</p>
+        <img src="images/image 16.jpg" alt="Bakery Image Placeholder" class="hero-img">
+    </header>
+
+    <section class="featured">
+        <h2>Featured Products</h2>
+        <div class="products">
+            <div class="product">
+                <img src="images/image 12.jpg" alt="Product 1">
+                <h3>Chocolate Cake</h3>
+            </div>
+            <div class="product">
+                <img src="images/image 8.jpg" alt="Product 2">
+                <h3>Strawberry Tart</h3>
+            </div>
+            <div class="product">
+                <img src="images/image 14.jpg" alt="Product 3">
+                <h3>Blueberry Muffin</h3>
+            </div>
+        </div>
+
+    </section>
+    <footer class="site-footer">
+     <div class="footer-container">
+        <div class="footer-index">
+            <h3>Enkodo Bakery</h3>
+            <p>Freshly baked treats and love in every bite.</p>
+        </div>
+      </div>
+      <p class="footer-bottom">© 2025 Enkodo Bakery. designed by Blen g/mariam,id-ugr/187960/16,section-2.Built with HTML and CSS.</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('navMenu');
+            menu.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
